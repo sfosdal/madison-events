@@ -1726,6 +1726,64 @@
     "checked": "2026-11-23T00:44:20.009Z",
     "from": 31.65
    }
+  },
+  {
+   "venue": "Overture Center",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.overture.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Camp Randall Stadium",
+   "title": "Wisconsin Badgers Football vs. Minnesota Gophers Football",
+   "date": "2026-11-27",
+   "time": "18:30:00",
+   "url": "https://uwbadgers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBC"
+    ]
+   }
+  },
+  {
+   "venue": "Overture Center",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.overture.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Majestic Theatre",
+   "title": "9th Annual Celebration of Tom Petty",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/9th-annual-celebration-of-tom-petty-madison-wisconsin-11-27-2026/event/07006529A5D2767F",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:57:43.412Z",
+    "from": 21.9
+   }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Bluegrass Black Friday",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/bluegrass-black-friday-madison-wisconsin-11-27-2026/event/0700650BA9213ED9",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 350,
+    "resale": 0,
+    "checked": "2026-11-23T00:57:46.610Z",
+    "from": 15
+   }
   }
  ]
 }
