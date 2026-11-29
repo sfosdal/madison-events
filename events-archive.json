@@ -1784,6 +1784,102 @@
     "checked": "2026-11-23T00:57:46.610Z",
     "from": 15
    }
+  },
+  {
+   "venue": "Breese Stevens Field",
+   "title": "Santa & Strut’s Small Business Spectacular - Day 1",
+   "date": "2026-11-28",
+   "time": "10:00",
+   "url": "https://www.breesestevensfield.com/upcoming-events/small-business-spectacular-2026-day-1",
+   "type": "sports"
+  },
+  {
+   "venue": "Overture Center",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.overture.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Wisconsin Chamber Orchestra: A Charlie Brown Christmas",
+   "date": "2026-11-28",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/wisconsin-chamber-orchestra-a-charlie-brown-madison-wisconsin-11-28-2026/event/070064E9A8452403",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:21:12.394Z",
+    "from": 62.01
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Hockey vs. Canisius Golden Griffins Hockey",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Overture Center",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.overture.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Wisconsin Chamber Orchestra: A Charlie Brown Christmas",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/wisconsin-chamber-orchestra-a-charlie-brown-madison-wisconsin-11-28-2026/event/070064E9A83F23FE",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:21:32.527Z",
+    "from": 69.17
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Majestic Theatre",
+   "title": "Battle Of The Decades: 80s vs 90s vs. 00s",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/battle-of-the-decades-80s-vs-madison-wisconsin-11-28-2026/event/0700652BC4658B53",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:21:52.768Z",
+    "from": 19.3
+   }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "WOLX Presents: The Last Waltz and Beyond",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wolx-presents-the-last-waltz-and-madison-wisconsin-11-28-2026/event/07006532A3074C3C",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 339,
+    "resale": 0,
+    "checked": "2026-11-25T00:21:55.139Z",
+    "from": 15
+   }
   }
  ]
 }
