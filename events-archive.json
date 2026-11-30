@@ -1880,6 +1880,43 @@
     "checked": "2026-11-25T00:21:55.139Z",
     "from": 15
    }
+  },
+  {
+   "venue": "Breese Stevens Field",
+   "title": "Santa & Strut’s Small Business Spectacular - Day 2",
+   "date": "2026-11-29",
+   "time": "10:00",
+   "url": "https://www.breesestevensfield.com/upcoming-events/small-business-spectacular-2026-day-2",
+   "type": "sports"
+  },
+  {
+   "venue": "Overture Center",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.overture.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Hockey vs. Canisius Golden Griffins Hockey",
+   "date": "2026-11-29",
+   "time": "17:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Overture Center",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-11-29",
+   "time": "18:30:00",
+   "url": "https://www.overture.org",
+   "type": "arts"
   }
  ]
 }
