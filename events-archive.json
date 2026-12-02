@@ -1917,6 +1917,21 @@
    "time": "18:30:00",
    "url": "https://www.overture.org",
    "type": "arts"
+  },
+  {
+   "venue": "Majestic Theatre",
+   "title": "Almost Friday presents: Free Beer Christmas w/ Bear Trap (Ages 18+)",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/almost-friday-presents-free-beer-christmas-madison-wisconsin-12-01-2026/event/0700657797F1284C",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-30T00:56:21.134Z",
+    "from": 25
+   }
   }
  ]
 }
