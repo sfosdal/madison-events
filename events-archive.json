@@ -1965,6 +1965,64 @@
    "url": "https://www.ticketmaster.com/daisy-grenade-madison-wisconsin-12-03-2026/event/070064EA92141EBD",
    "age21": true,
    "type": "concert"
+  },
+  {
+   "venue": "Breese Stevens Field",
+   "title": "Fierce Friday Drag Bingo in The Forward Club",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "url": "https://www.breesestevensfield.com/upcoming-events/fierce-friday-drag-bingo-12-4-2026",
+   "type": "sports"
+  },
+  {
+   "venue": "UW Field House",
+   "title": "NCAA Volleyball Championship: Second Round",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://uwbadgers.com/sports/womens-volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "AMA Partzilla Arenacross: Track Walk Experience",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ama-partzilla-arenacross-track-walk-experience-madison-wisconsin-12-04-2026/event/0700654D835B204F"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "AMA Partzilla National Arenacross Championship Series",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ama-partzilla-national-arenacross-championship-series-madison-wisconsin-12-04-2026/event/07006521EC2774DC",
+   "type": "sports"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Steely Dane",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/steely-dane-madison-wisconsin-12-04-2026/event/0700651B9E4D25D4",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sylvee",
+   "title": "Aly & AJ- Places To Run Tour 2026",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/aly-aj-places-to-run-tour-madison-wisconsin-12-04-2026/event/0700638315AEAA2F",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:46:24.726Z"
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Varsity Mac + Scorched Waves W/ Velvet Blue & In Ropes",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/varsity-mac-scorched-waves-w-velvet-madison-wisconsin-12-04-2026/event/07006536C59A4F83",
+   "age21": true,
+   "type": "concert"
   }
  ]
 }
