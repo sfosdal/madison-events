@@ -2023,6 +2023,51 @@
    "url": "https://www.ticketmaster.com/varsity-mac-scorched-waves-w-velvet-madison-wisconsin-12-04-2026/event/07006536C59A4F83",
    "age21": true,
    "type": "concert"
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Womens Basketball vs. Illinois Fighting Illini Womens Basketball",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "AMA Partzilla Arenacross: Track Walk Experience",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/ama-partzilla-arenacross-track-walk-experience-madison-wisconsin-12-05-2026/event/0700654D83682061"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "AMA Partzilla National Arenacross Championship Series",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/ama-partzilla-national-arenacross-championship-series-madison-wisconsin-12-05-2026/event/07006521EC2D74DF",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:20:15.759Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Hundreds of Beavers",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://barrymorelive.com/event/hundreds-of-beavers-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Majestic Theatre",
+   "title": "2010s Night (ages 18+)",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/2010s-night-ages-18-madison-wisconsin-12-05-2026/event/07006571A2BC3684",
+   "type": "concert"
   }
  ]
 }
