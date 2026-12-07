@@ -2068,6 +2068,21 @@
    "time": "21:00:00",
    "url": "https://www.ticketmaster.com/2010s-night-ages-18-madison-wisconsin-12-05-2026/event/07006571A2BC3684",
    "type": "concert"
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Anthony Gomes",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/anthony-gomes-madison-wisconsin-12-06-2026/event/070064E6D77D338E",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 215,
+    "resale": 0,
+    "checked": "2026-12-04T23:35:08.383Z",
+    "from": 35
+   }
   }
  ]
 }
