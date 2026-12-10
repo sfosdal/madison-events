@@ -2096,6 +2096,28 @@
      "Peacock"
     ]
    }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Nerd Nite",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://high-noon.com/event/nerd-nite-december-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sylvee",
+   "title": "Imminence - Axis Mundi Tour: North America 2026",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/imminence-axis-mundi-tour-north-america-madison-wisconsin-12-09-2026/event/070064CBBD62536C",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:47:59.424Z",
+    "from": 39.75
+   }
   }
  ]
 }
