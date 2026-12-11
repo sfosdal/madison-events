@@ -2118,6 +2118,27 @@
     "checked": "2026-12-09T02:47:59.424Z",
     "from": 39.75
    }
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Hockey vs. Nebraska Omaha Mavericks Hockey",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Jordan Jensen: The Wet Hug Tour",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jordan-jensen-the-wet-hug-tour-madison-wisconsin-12-10-2026/event/07006547E45B8454",
+   "type": "arts"
   }
  ]
 }
