@@ -2139,6 +2139,79 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/jordan-jensen-the-wet-hug-tour-madison-wisconsin-12-10-2026/event/07006547E45B8454",
    "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Elmo's Got the Moves",
+   "date": "2026-12-11",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/elmos-got-the-moves-madison-wisconsin-12-11-2026/event/07006493C2DD54F0",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:39:37.868Z",
+    "from": 59.63
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Elmo's Got The Moves - Photo Experience",
+   "date": "2026-12-11",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/elmos-got-the-moves-photo-experience-madison-wisconsin-12-11-2026/event/07006493C2E554FF",
+   "tickets": {
+    "box": 65,
+    "resale": 0,
+    "checked": "2026-12-10T01:39:40.968Z",
+    "from": 40
+   }
+  },
+  {
+   "venue": "Breese Stevens Field",
+   "title": "Pile of Cats Theater Co. Presents... Laughing Jackdaws in The Forward Club",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "url": "https://www.breesestevensfield.com/upcoming-events/pile-of-cats-theater-co-presents-laughing-jackdaws-12-11",
+   "type": "sports"
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Hockey vs. Nebraska Omaha Mavericks Hockey",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Creepfunk Christmas W/ Steez & Modern Joey",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/creepfunk-christmas-w-steez-modern-joey-madison-wisconsin-12-11-2026/event/07006553D1BA6957",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 352,
+    "resale": 0,
+    "checked": "2026-12-10T01:39:43.929Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Majestic Theatre",
+   "title": "Gasolina Party (Ages 18+)",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/gasolina-party-ages-18-madison-wisconsin-12-11-2026/event/07006557A70A6286",
+   "age21": true,
+   "type": "concert"
   }
  ]
 }
