@@ -2212,6 +2212,68 @@
    "url": "https://www.ticketmaster.com/gasolina-party-ages-18-madison-wisconsin-12-11-2026/event/07006557A70A6286",
    "age21": true,
    "type": "concert"
+  },
+  {
+   "venue": "Breese Stevens Field",
+   "title": "Santa Cycle Rampage - Madison",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.breesestevensfield.com/upcoming-events/santa-cycle-rampage-madison-2027",
+   "type": "sports"
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Studio Dansu – A Nutcracker Masquerade",
+   "date": "2026-12-12",
+   "time": "14:30",
+   "url": "https://www.etix.com/ticket/p/66095227/a-nutcracker-masquerade-madison-barrymore-theatre",
+   "type": "concert"
+  },
+  {
+   "venue": "Breese Stevens Field",
+   "title": "Pile of Cats Theater Co. Presents... Laughing Jackdaws in The Forward Club",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://www.breesestevensfield.com/upcoming-events/pile-of-cats-theater-co-presents-laughing-jackdaws-12-12",
+   "type": "sports"
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Studio Dansu – A Nutcracker Masquerade",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://www.etix.com/ticket/p/88239329/a-nutcracker-masquerade-madison-barrymore-theatre",
+   "type": "concert"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Kip Moore - Reason To Believe Acoustic Tour",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/kip-moore-reason-to-believe-acoustic-madison-wisconsin-12-12-2026/event/07006523D282565D",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:03:08.278Z",
+    "from": 83.48
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Honeycomb and Laerz",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/honeycomb-and-laerz-madison-wisconsin-12-12-2026/event/070065589E472BF6",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 363,
+    "resale": 0,
+    "checked": "2026-12-10T02:03:11.163Z",
+    "from": 20
+   }
   }
  ]
 }
