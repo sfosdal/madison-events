@@ -2274,6 +2274,22 @@
     "checked": "2026-12-10T02:03:11.163Z",
     "from": 20
    }
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Holiday Mini Flea Market",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://barrymorelive.com/event/holiday-mini-flea-market/",
+   "type": "concert"
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Madison Music Foundry Student Showcase",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://high-noon.com/event/madison-music-foundry-student-showcase-december/",
+   "type": "concert"
   }
  ]
 }
