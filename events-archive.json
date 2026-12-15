@@ -2290,6 +2290,14 @@
    "time": "11:00",
    "url": "https://high-noon.com/event/madison-music-foundry-student-showcase-december/",
    "type": "concert"
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Madison StorySLAM",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "url": "https://high-noon.com/event/madison-storyslam-december/",
+   "type": "concert"
   }
  ]
 }
