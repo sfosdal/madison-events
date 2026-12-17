@@ -2313,6 +2313,35 @@
     "checked": "2026-12-15T07:14:16.416Z",
     "from": 30
    }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Solshade w/ JF Zastrow & Bitter",
+   "date": "2026-12-16",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/solshade-w-jf-zastrow-bitter-madison-wisconsin-12-16-2026/event/0700647BADC656D8",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 376,
+    "resale": 0,
+    "checked": "2026-12-15T07:21:34.976Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Meateater Live: The Christmas Tour",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/meateater-live-the-christmas-tour-madison-wisconsin-12-16-2026/event/07006511B7483FE4",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:21:55.016Z",
+    "from": 83.48
+   },
+   "soldOut": true
   }
  ]
 }
