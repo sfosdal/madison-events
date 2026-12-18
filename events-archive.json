@@ -2342,6 +2342,21 @@
     "from": 83.48
    },
    "soldOut": true
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Social Cig & Paperback w/ James Norcross",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/social-cig-paperback-w-james-norcross-madison-wisconsin-12-17-2026/event/07006550B38D7DDC",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 332,
+    "resale": 0,
+    "checked": "2026-12-15T07:28:53.824Z",
+    "from": 10
+   }
   }
  ]
 }
