@@ -2357,6 +2357,29 @@
     "checked": "2026-12-15T07:28:53.824Z",
     "from": 10
    }
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Found Footage Fest’s Holiday Spectacular 2026",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://barrymorelive.com/event/found-footage-fests-holiday-spectacular-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "A Very Merry Porch Beers!",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/a-very-merry-porch-beers-madison-wisconsin-12-18-2026/event/07006578D7C05F0E",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 360,
+    "resale": 0,
+    "checked": "2026-12-16T00:53:03.973Z",
+    "from": 12
+   }
   }
  ]
 }
