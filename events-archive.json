@@ -2380,6 +2380,43 @@
     "checked": "2026-12-16T00:53:03.973Z",
     "from": 12
    }
+  },
+  {
+   "venue": "Breese Stevens Field",
+   "title": "Cheshire Cat Comedy Presents... Hot Take: A Comedy Show",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://www.breesestevensfield.com/upcoming-events/cheshire-cat-comedy-presents-hot-take-12-19-2026",
+   "type": "sports"
+  },
+  {
+   "venue": "Majestic Theatre",
+   "title": "Jed And Company",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jed-and-company-madison-wisconsin-12-19-2026/event/07006546A0334AB4",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:43:40.978Z",
+    "from": 16.2
+   }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Waylan St. Palan & The Magic Elves",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/waylan-st-palan-the-magic-elves-madison-wisconsin-12-19-2026/event/070065698B042082",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 256,
+    "resale": 0,
+    "checked": "2026-12-19T00:43:43.416Z",
+    "from": 20
+   }
   }
  ]
 }
