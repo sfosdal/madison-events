@@ -2417,6 +2417,21 @@
     "checked": "2026-12-19T00:43:43.416Z",
     "from": 20
    }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "Wheelhouse and Lucas Cates Band 12th Annual Ugly Sweater Party",
+   "date": "2026-12-20",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/wheelhouse-and-lucas-cates-band-12th-madison-wisconsin-12-20-2026/event/0700653123D8BD28",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 237,
+    "resale": 0,
+    "checked": "2026-12-19T01:03:55.606Z",
+    "from": 15
+   }
   }
  ]
 }
